@@ -1,0 +1,12 @@
+{
+  ApplicationName = "FNT";
+  ApplicationDescription = "Graphical front-end for fnt(1), APT for fonts: search, preview, install and remove fonts.";
+  ApplicationRelease = "1.0";
+  FullVersionID = "1.0";
+  NSIcon = "FNT.tiff";
+  NSPrincipalClass = "NSApplication";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  Copyright = "Copyright (C) 2026";
+  CopyrightDescription = "Released under the GNU GPL v2 or later";
+  URL = "https://github.com/alexmyczko/fnt";
+}

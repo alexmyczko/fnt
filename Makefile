@@ -8,7 +8,7 @@ VERSION := $(shell sed -n 's/^VERSION\s*=\s*\(.*\)/\1/p' $(BIN))
 all:
 	@echo make install          to install the software
 	@echo make uninstall        to remove the software
-	@echo make macos            build macOS gui
+#	@echo make macos            build macOS gui
 	@echo make gnustep          build GNUstep gui
 
 install:
@@ -26,16 +26,17 @@ uninstall:
 	rm -v -f $(DESTDIR)/$(MANDIR)/man1/fnt.1.gz
 	rm -v -f $(DESTDIR)/$(ZCOMPDIR)/_fnt
 
-macos:
-	@echo building for macOS
-	clang -framework Cocoa -o FNT FNT.m
+#macos:
+#	@echo building for macOS
+#	clang -framework Cocoa -o FNT FNT.m
 
 gnustep:
 	@echo building for GNUstep
-	gcc `gnustep-config --objc-flags` -lgnustep-base -lgnustep-gui -lgnustep-back -fobjc-arc -o FNT FNT.m
+	$(MAKE) -C FNT
+#	gcc `gnustep-config --objc-flags` -lgnustep-base -lgnustep-gui -lgnustep-back -fobjc-arc -o FNT FNT.m
 
 clean:
-	@echo nothing to clean
+	$(MAKE) -C FNT clean
 
 release:
 	cd .. ; tar cf fnt-$(VERSION).tar --exclude-vcs fnt ; xz -9f fnt-$(VERSION).tar
