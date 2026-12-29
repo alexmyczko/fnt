@@ -1,8 +1,8 @@
 {
   ApplicationName = "FNT";
   ApplicationDescription = "Graphical front-end for fnt(1), APT for fonts: search, preview, install and remove fonts.";
-  ApplicationRelease = "1.0";
-  FullVersionID = "1.0";
+  ApplicationRelease = "2.0";
+  FullVersionID = "2.0";
   NSIcon = "FNT.tiff";
   NSPrincipalClass = "NSApplication";
   Authors = ("Alex Myczko <tar@debian.org>");
